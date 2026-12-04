@@ -8,11 +8,12 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Goal
 
-- Install and configure shadcn/ui with dark theme tokens; add UI primitive components.
+- Feature 03: Authentication and route protection (Clerk).
 
 ## Completed
 
 - Feature 01: Design system — shadcn/ui (style: base-nova, Tailwind 4), Button, Card, Dialog, Input, Tabs, Textarea, ScrollArea components in `components/ui/`, lucide-react, `lib/utils.ts` cn() helper, dark-only theme tokens in `globals.css` with shadcn variable overrides and project-specific `@theme inline` Tailwind utilities.
+- Feature 02: Editor chrome — `EditorNavbar` (fixed top bar, sidebar toggle with PanelLeftOpen/PanelLeftClose icons) and `ProjectSidebar` (floating overlay, slides from left, Tabs for My Projects / Shared, New Project button) in `components/editor/`; existing `dialog.tsx` primitives (DialogTitle, DialogDescription, DialogFooter) confirmed ready for future dialog use.
 
 ## In Progress
 
@@ -20,7 +21,7 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Next Up
 
-- Feature 02: Authentication and route protection (Clerk).
+- Feature 03: Authentication and route protection (Clerk).
 
 ## Open Questions
 

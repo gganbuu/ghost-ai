@@ -67,6 +67,8 @@
 }
 
 :root {
+    color-scheme: dark;
+
     /* project raw tokens */
     --bg-base: #080809;
     --bg-surface: #111114;
